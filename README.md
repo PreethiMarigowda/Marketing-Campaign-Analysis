@@ -1,55 +1,51 @@
-# 📊 Data Analyst Portfolio
+# Data Analytics Projects Portfolio
 
-**Build a Job-Ready Portfolio with Real-World Projects**
+A collection of hands-on data analytics projects focused on solving business problems using SQL, Python, Excel and Power BI.
 
-SQL • Power BI • Python
+This repository includes practical exercises covering data cleaning, exploratory data analysis, customer segmentation, sales performance, marketing analytics and business intelligence.
 
----
+## Projects Included
 
-## 📚 The Book Series
+| # | Project | Primary Tool | Level |
+|---|---|---|---|
+| 1 | HR Employee Directory & Headcount Insights | SQL | Beginner |
+| 2 | Product Catalog Cleanup & Pricing Audit | SQL | Beginner |
+| 3 | Customer Analysis: Segments & Retention | SQL | Beginner |
+| 4 | Monthly Sales Performance Dashboard | Power BI | Beginner |
+| 5 | Order Fulfillment Analysis | Power BI | Beginner |
+| 6 | Regional Sales Performance Dashboard | Power BI | Intermediate |
+| 7 | Marketing Campaign ROI Dashboard | Power BI | Intermediate |
+| 8 | Customer Segmentation with RFM Analysis | Python | Intermediate |
+| 9 | Sales Forecasting & Trend Analysis | Python | Intermediate |
+| 10 | E-Commerce Executive Dashboard | Power BI | Capstone |
 
-This repository contains all resources for the **Data Analyst Portfolio Starter** book series:
+## Featured Project: Marketing Campaign ROI Dashboard
 
-| Volume | Title | Projects | Status |
-|--------|-------|----------|--------|
-| **1** | Portfolio Starter | 10 projects | ✅ Available |
-| 2 | Intermediate Analytics | 10 projects | 🔜 Coming soon |
-| 3 | Advanced Dashboards | 10 projects | 🔜 Coming soon |
-| 4 | Python Automation | 10 projects | 🔜 Coming soon |
-| 5 | Capstone Collection | 10 projects | 🔜 Coming soon |
+**Objective:** Analyse marketing campaign performance and evaluate the return on marketing investments.
 
----
+**Key areas of analysis:**
+- Campaign performance evaluation.
+- Marketing ROI analysis.
+- Comparison of campaign results.
+- Identification of high-performing campaigns.
+- Data visualisation and business reporting.
 
-## 📥 Quick Start
+**Tool:** Power BI
 
-### 1. Get the Book
-📘 **[Data Analyst Portfolio Starter — Available on Amazon](https://www.amazon.com)**
+## Technical Skills Covered
 
-### 2. Download Resources
-```bash
-git clone https://github.com/houda-research/data-analyst-portfolio.git
-```
+- **SQL:** Data retrieval, filtering, joins, aggregations and data analysis.
+- **Python:** Data manipulation and exploratory data analysis.
+- **Power BI:** Dashboard development, data visualisation and business reporting.
+- **Excel:** Data analysis and spreadsheet-based reporting.
 
-Or click **Code → Download ZIP** above.
+## Repository Structure
 
-### 3. Start Learning
-Navigate to `volume1/project_01_hr_employee_directory/` and follow along with the book!
-
----
-
-## 📂 Repository Structure
-
-```
-data-analyst-portfolio/
+```text
+Marketing-Campaign-Analysis/
 │
 ├── volume1/
 │   ├── project_01_hr_employee_directory/
-│   │   ├── employee_directory.csv      ← Dataset
-│   │   ├── solution.sql                ← SQL queries
-│   │   ├── dashboard.pbit              ← Power BI template
-│   │   ├── analysis.ipynb              ← Python notebook
-│   │   └── README.md                   ← Project overview
-│   │
 │   ├── project_02_product_catalog/
 │   ├── project_03_customer_analysis/
 │   ├── project_04_monthly_sales_dashboard/
@@ -60,84 +56,30 @@ data-analyst-portfolio/
 │   ├── project_09_sales_forecasting/
 │   └── project_10_ecommerce_capstone/
 │
-├── volume2/  (coming soon)
-├── volume3/  (coming soon)
-│
-├── README.md
-└── LICENSE
+├── LICENSE
+└── README.md
 ```
 
----
+## Tools & Requirements
 
-## 🎯 Volume 1: Portfolio Starter (10 Projects)
+- SQL environment: MySQL, PostgreSQL, SQLite or SQL Server.
+- Power BI Desktop.
+- Python 3.8 or later.
+- Python libraries: Pandas, Matplotlib and Seaborn.
 
-| # | Project | Primary Tool | Level | Time |
-|---|---------|--------------|-------|------|
-| 1 | HR Employee Directory & Headcount Insights | SQL | Beginner | 45-60 min |
-| 2 | Product Catalog Cleanup & Pricing Audit | SQL | Beginner | 45-60 min |
-| 3 | Customer Analysis: Segments & Retention | SQL | Beginner | 60 min |
-| 4 | Monthly Sales Performance Dashboard | Power BI | Beginner | 60-90 min |
-| 5 | Order Fulfillment Analysis (Joins + KPIs) | Power BI | Beginner | 60-90 min |
-| 6 | Regional Sales Performance Dashboard | Power BI | Intermediate | 90 min |
-| 7 | Marketing Campaign ROI Dashboard | Power BI | Intermediate | 90 min |
-| 8 | Customer Segmentation with RFM | Python | Intermediate | 90-120 min |
-| 9 | Sales Forecasting & Trend Analysis | Python | Intermediate | 90-120 min |
-| 10 | E-Commerce Executive Dashboard (Capstone) | Power BI | Portfolio | 2-3 hours |
+Refer to the individual project folders for their datasets, implementation files and instructions.
 
----
+## Learning Objectives
 
-## 🛠 What's Included
+Through these projects, the portfolio explores:
 
-Each project folder contains:
+- Understanding and cleaning structured datasets.
+- Writing SQL queries to extract meaningful information.
+- Performing exploratory data analysis.
+- Analysing business performance and customer behaviour.
+- Building dashboards to communicate insights.
+- Supporting business decisions through data analysis.
 
-| File | Description |
-|------|-------------|
-| `*.csv` | Dataset(s) ready to import |
-| `solution.sql` | Complete SQL queries with comments |
-| `dashboard.pbit` | Power BI template file |
-| `analysis.ipynb` | Python Jupyter notebook |
-| `README.md` | Project overview and instructions |
+## License
 
----
-
-## 💻 Requirements
-
-- **SQL**: Any SQL environment (SQLite, PostgreSQL, MySQL, SQL Server)
-- **Power BI**: Power BI Desktop (free) — [Download](https://powerbi.microsoft.com/desktop/)
-- **Python**: Python 3.8+ with pandas, matplotlib, seaborn
-
----
-
-## 📊 Data Specifications
-
-- **Format**: CSV (UTF-8)
-- **Date format**: YYYY-MM-DD (ISO 8601)
-- **Currency**: USD
-- **Decimal separator**: Period (.)
-
----
-
-## 🤝 Support
-
-- 📘 **Book**: Full tutorials and step-by-step instructions
-- 🐛 **Issues**: Open a GitHub issue for bugs or questions
-- ⭐ **Star**: If you find this helpful, please star the repo!
-
----
-
-## 📝 License
-
-MIT License — See [LICENSE](LICENSE) for details.
-
----
-
-## 👩‍💻 Author
-
-**Houda**  
-Data Professional & Technical Author
-
-📘 [Amazon Author Page](https://www.amazon.com)
-
----
-
-*Made with ❤️ for aspiring Data Analysts*
+This project includes materials distributed under the MIT License. See [LICENSE](LICENSE) for details.
