@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,department,job_title,hire_date,salary,email,city,is_active
+1,Jane,Brown,Sales,Coordinator,2024-05-02 15:56:35,47185,emp1@company.com,Chicago,True
+2,John,Martinez,Operations,Director,2019-10-19 21:17:16,98704,emp2@company.com,Los Angeles,True
+3,David,Martinez,Operations,Director,2024-01-21 19:20:10,74099,emp3@company.com,Philadelphia,True
+4,Sarah,Jones,Sales,Manager,2022-01-15 22:44:23,43571,emp4@company.com,Chicago,False
+5,Sarah,Wilson,Marketing,Analyst,2022-12-03 10:45:16,73044,emp5@company.com,Los Angeles,True
+6,Michael,Miller,Sales,Director,2022-09-04 13:20:20,86214,emp6@company.com,Philadelphia,True
+7,Jane,Wilson,Sales,Analyst,2022-03-22 22:40:38,96228,emp7@company.com,Houston,True
+8,Robert,Miller,IT,Manager,2019-02-19 05:22:01,83984,emp8@company.com,Phoenix,False
+9,Jane,Garcia,Sales,Analyst,2022-03-21 17:54:26,75774,emp9@company.com,Philadelphia,True
+10,Olivia,Brown,Finance,Director,2023-02-06 21:19:18,37568,emp10@company.com,Houston,True
+11,James,Williams,Marketing,Analyst,2020-12-17 03:26:02,97592,emp11@company.com,Phoenix,True
+12,John,Martinez,IT,Associate,2020-11-20 06:51:32,102563,emp12@company.com,New York,True
+13,John,Davis,Operations,Manager,2023-04-04 13:30:11,37695,emp13@company.com,New York,True
+14,Jane,Johnson,HR,Coordinator,2020-06-07 03:56:23,83190,emp14@company.com,New York,True
+15,Sarah,Smith,Marketing,Analyst,2020-10-19 16:02:31,40258,emp15@company.com,Philadelphia,False
+16,Sarah,Johnson,Finance,Director,2021-07-10 22:09:06,74504,emp16@company.com,Los Angeles,True
+17,Robert,Williams,Marketing,Manager,2020-10-20 06:15:49,68159,emp17@company.com,Phoenix,False
+18,Olivia,Williams,Operations,Director,2022-05-31 02:27:13,48986,emp18@company.com,New York,True
+19,John,Miller,Finance,Director,2022-09-11 22:38:15,96858,emp19@company.com,Chicago,True
+20,Robert,Wilson,Finance,Analyst,2020-09-18 08:29:31,47666,emp20@company.com,Phoenix,True
+21,Sarah,Johnson,HR,Director,2018-02-22 07:56:13,73660,emp21@company.com,Phoenix,False
+22,Robert,Miller,Marketing,Analyst,2021-05-19 18:12:53,38561,emp22@company.com,Los Angeles,False
+23,James,Miller,HR,Coordinator,2018-02-08 17:06:09,61854,emp23@company.com,Houston,True
+24,Sarah,Wilson,HR,Associate,2024-09-09 10:00:25,99505,emp24@company.com,Los Angeles,True
+25,Emma,Davis,Marketing,Director,2021-05-15 15:34:45,87251,emp25@company.com,New York,False
+26,Olivia,Martinez,Sales,Director,2018-12-18 06:26:04,57662,emp26@company.com,Chicago,True
+27,David,Jones,Sales,Director,2021-02-20 10:32:56,43392,emp27@company.com,Chicago,True
+28,John,Martinez,Operations,Specialist,2023-08-12 12:16:48,65535,emp28@company.com,New York,True
+29,Michael,Smith,HR,Specialist,2021-05-16 13:19:22,113603,emp29@company.com,Chicago,True
+30,James,Johnson,IT,Manager,2024-09-19 08:18:02,87256,emp30@company.com,Los Angeles,False
+31,Emily,Martinez,HR,Associate,2021-05-20 20:18:06,70222,emp31@company.com,Philadelphia,True
+32,David,Jones,HR,Associate,2019-12-22 11:51:05,112373,emp32@company.com,Los Angeles,False
+33,Michael,Garcia,HR,Specialist,2024-05-08 18:18:39,114575,emp33@company.com,Philadelphia,False
+34,Sarah,Johnson,Operations,Manager,2023-09-27 00:31:23,119651,emp34@company.com,New York,False
+35,Emily,Jones,Sales,Specialist,2022-12-08 06:31:23,98335,emp35@company.com,Chicago,True
+36,Jane,Miller,Operations,Coordinator,2024-02-29 10:48:46,45965,emp36@company.com,Phoenix,False
+37,Jane,Williams,Operations,Manager,2020-07-12 02:51:41,59538,emp37@company.com,Houston,True
+38,James,Davis,Operations,Associate,2021-10-29 04:17:01,105592,emp38@company.com,Phoenix,True
+39,Jane,Smith,Sales,Associate,2022-10-15 14:33:18,43110,emp39@company.com,Philadelphia,True
+40,Emily,Jones,Sales,Specialist,2019-08-29 03:53:22,114309,emp40@company.com,Los Angeles,True
+41,Emily,Martinez,HR,Coordinator,2019-01-06 22:30:03,62266,emp41@company.com,Los Angeles,True
+42,Olivia,Williams,Operations,Specialist,2019-12-09 14:20:38,87992,emp42@company.com,Los Angeles,True
+43,David,Martinez,IT,Analyst,2024-03-23 07:04:19,117948,emp43@company.com,Los Angeles,True
+44,John,Johnson,Sales,Analyst,2022-01-27 01:28:31,41910,emp44@company.com,Houston,True
+45,Emma,Jones,Marketing,Coordinator,2021-12-25 15:59:52,35206,emp45@company.com,New York,True
+46,Robert,Martinez,Marketing,Director,2024-04-28 01:29:38,58419,emp46@company.com,Los Angeles,True
+47,Jane,Wilson,Marketing,Director,2024-06-16 06:36:20,85636,emp47@company.com,Philadelphia,True
+48,James,Brown,Finance,Analyst,2024-02-18 04:36:02,85015,emp48@company.com,Chicago,True
+49,Jane,Williams,HR,Analyst,2024-03-13 00:23:48,89268,emp49@company.com,Houston,True
+50,Robert,Garcia,Marketing,Director,2019-10-09 04:42:48,53141,emp50@company.com,Philadelphia,False
+51,David,Williams,HR,Manager,2018-05-07 20:10:14,115356,emp51@company.com,Philadelphia,True
+52,Olivia,Martinez,Marketing,Director,2019-10-22 09:42:41,106910,emp52@company.com,Los Angeles,False
+53,Emily,Martinez,IT,Specialist,2019-07-20 23:28:03,91044,emp53@company.com,Chicago,False
+54,Olivia,Smith,HR,Manager,2018-08-22 17:24:40,102214,emp54@company.com,Los Angeles,True
+55,Sarah,Wilson,Marketing,Specialist,2021-10-30 10:49:31,68827,emp55@company.com,Philadelphia,False
+56,Jane,Garcia,Sales,Analyst,2018-02-09 04:22:37,90820,emp56@company.com,New York,False
+57,John,Davis,HR,Manager,2019-06-02 19:22:33,97623,emp57@company.com,Houston,False
+58,Sarah,Smith,Finance,Specialist,2020-03-04 16:29:13,116734,emp58@company.com,New York,True
+59,David,Johnson,Sales,Specialist,2022-10-15 09:58:12,110450,emp59@company.com,Houston,True
+60,Jane,Garcia,Sales,Manager,2023-11-28 02:50:41,57299,emp60@company.com,Los Angeles,True
+61,Sarah,Jones,Operations,Coordinator,2018-05-12 20:32:46,78585,emp61@company.com,Los Angeles,True
+62,Jane,Brown,Finance,Director,2024-06-19 01:43:07,99044,emp62@company.com,Houston,False
+63,James,Smith,Sales,Associate,2020-10-25 17:59:35,77557,emp63@company.com,Chicago,True
+64,David,Brown,Sales,Specialist,2022-09-06 11:06:22,84080,emp64@company.com,Chicago,True
+65,Emma,Wilson,Marketing,Director,2024-08-01 05:16:18,37693,emp65@company.com,Los Angeles,False
+66,Emily,Johnson,Marketing,Associate,2022-09-03 01:50:05,104163,emp66@company.com,Los Angeles,True
+67,Michael,Johnson,HR,Director,2020-03-09 09:03:12,60939,emp67@company.com,New York,True
+68,Emily,Davis,HR,Analyst,2019-03-13 10:55:31,83925,emp68@company.com,Philadelphia,True
+69,Emily,Johnson,HR,Associate,2023-02-09 05:49:27,77941,emp69@company.com,Los Angeles,False
+70,Sarah,Martinez,Marketing,Director,2018-09-24 12:24:35,56834,emp70@company.com,Houston,True
+71,David,Williams,HR,Specialist,2024-10-29 06:17:33,53047,emp71@company.com,Chicago,False
+72,Jane,Williams,Sales,Associate,2020-09-24 14:04:53,61105,emp72@company.com,Chicago,True
+73,Olivia,Davis,Marketing,Analyst,2020-10-13 03:51:17,110766,emp73@company.com,New York,False
+74,Michael,Martinez,HR,Manager,2024-05-10 23:31:53,50707,emp74@company.com,Chicago,False
+75,Robert,Williams,Sales,Specialist,2018-09-16 12:13:55,56976,emp75@company.com,Chicago,False
+76,Sarah,Jones,HR,Analyst,2022-04-06 14:12:44,79262,emp76@company.com,Philadelphia,True
+77,Michael,Martinez,IT,Analyst,2022-05-14 22:27:10,58776,emp77@company.com,Phoenix,False
+78,Emma,Wilson,HR,Associate,2022-01-20 14:37:05,65080,emp78@company.com,Houston,False
+79,James,Miller,IT,Director,2021-06-03 08:37:45,101842,emp79@company.com,Philadelphia,True
+80,David,Brown,HR,Manager,2019-09-02 03:44:43,96373,emp80@company.com,Phoenix,True
+81,Robert,Martinez,Operations,Specialist,2018-04-10 08:49:37,41776,emp81@company.com,Chicago,True
+82,Sarah,Brown,Operations,Specialist,2020-09-28 16:09:45,90016,emp82@company.com,New York,False
+83,Emily,Jones,Finance,Director,2020-09-12 14:57:01,44474,emp83@company.com,New York,True
+84,John,Miller,Operations,Manager,2022-10-26 17:49:01,93053,emp84@company.com,Chicago,True
+85,Sarah,Garcia,Operations,Associate,2023-06-01 01:50:22,56959,emp85@company.com,Los Angeles,False
+86,John,Davis,HR,Specialist,2024-05-19 03:08:31,40530,emp86@company.com,Phoenix,True
+87,Emily,Martinez,Marketing,Manager,2019-11-29 23:17:34,38748,emp87@company.com,Chicago,True
+88,James,Davis,Marketing,Associate,2021-07-16 02:15:35,48545,emp88@company.com,New York,True
+89,David,Johnson,IT,Associate,2019-01-30 21:31:57,101199,emp89@company.com,New York,True
+90,Jane,Brown,Marketing,Specialist,2019-02-26 16:27:02,69766,emp90@company.com,Phoenix,True
+91,Sarah,Brown,Sales,Director,2020-11-01 16:14:51,108530,emp91@company.com,Houston,True
+92,Olivia,Johnson,Finance,Coordinator,2024-02-27 06:15:20,96087,emp92@company.com,Chicago,True
+93,Emily,Garcia,Operations,Specialist,2021-03-22 17:49:49,103840,emp93@company.com,Philadelphia,True
+94,Sarah,Smith,Finance,Analyst,2019-09-30 19:10:31,89384,emp94@company.com,Chicago,True
+95,Emma,Wilson,Sales,Analyst,2022-05-12 09:52:20,86005,emp95@company.com,Houston,True
+96,James,Martinez,Operations,Associate,2019-11-11 21:38:23,81576,emp96@company.com,Phoenix,False
+97,Emma,Brown,IT,Coordinator,2020-11-27 06:23:13,74353,emp97@company.com,Phoenix,True
+98,Michael,Wilson,Sales,Specialist,2023-05-28 02:33:18,97003,emp98@company.com,New York,True
+99,David,Brown,Sales,Analyst,2020-03-18 04:06:12,118211,emp99@company.com,Houston,True
+100,Michael,Smith,Finance,Analyst,2021-04-20 12:46:15,87733,emp100@company.com,Phoenix,False
